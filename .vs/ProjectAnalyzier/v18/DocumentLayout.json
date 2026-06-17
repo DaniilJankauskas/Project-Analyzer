@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Daniil\\Desktop\\ProjectAnalyzier\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43C41439-ECD9-4DE0-9D72-9DF75E3612B0}|ProjectAnalyzier.Cli\\ProjectAnalyzier.Cli.csproj|c:\\users\\daniil\\desktop\\projectanalyzier\\projectanalyzier.cli\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43C41439-ECD9-4DE0-9D72-9DF75E3612B0}|ProjectAnalyzier.Cli\\ProjectAnalyzier.Cli.csproj|solutionrelative:projectanalyzier.cli\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AF40E0-9631-4403-8FFB-0AFF4E36DCDA}|ProjectAnalyzier.Core\\ProjectAnalyzier.Core.csproj|c:\\users\\daniil\\desktop\\projectanalyzier\\projectanalyzier.core\\counting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AF40E0-9631-4403-8FFB-0AFF4E36DCDA}|ProjectAnalyzier.Core\\ProjectAnalyzier.Core.csproj|solutionrelative:projectanalyzier.core\\counting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AF40E0-9631-4403-8FFB-0AFF4E36DCDA}|ProjectAnalyzier.Core\\ProjectAnalyzier.Core.csproj|c:\\users\\daniil\\desktop\\projectanalyzier\\projectanalyzier.core\\watchingdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AF40E0-9631-4403-8FFB-0AFF4E36DCDA}|ProjectAnalyzier.Core\\ProjectAnalyzier.Core.csproj|solutionrelative:projectanalyzier.core\\watchingdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 487,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WatchingData.cs",
+              "DocumentMoniker": "C:\\Users\\Daniil\\Desktop\\ProjectAnalyzier\\ProjectAnalyzier.Core\\WatchingData.cs",
+              "RelativeDocumentMoniker": "ProjectAnalyzier.Core\\WatchingData.cs",
+              "ToolTip": "C:\\Users\\Daniil\\Desktop\\ProjectAnalyzier\\ProjectAnalyzier.Core\\WatchingData.cs",
+              "RelativeToolTip": "ProjectAnalyzier.Core\\WatchingData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T10:12:50.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Counting.cs",
+              "DocumentMoniker": "C:\\Users\\Daniil\\Desktop\\ProjectAnalyzier\\ProjectAnalyzier.Core\\Counting.cs",
+              "RelativeDocumentMoniker": "ProjectAnalyzier.Core\\Counting.cs",
+              "ToolTip": "C:\\Users\\Daniil\\Desktop\\ProjectAnalyzier\\ProjectAnalyzier.Core\\Counting.cs",
+              "RelativeToolTip": "ProjectAnalyzier.Core\\Counting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T10:12:51.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Daniil\\Desktop\\ProjectAnalyzier\\ProjectAnalyzier.Cli\\Program.cs",
+              "RelativeDocumentMoniker": "ProjectAnalyzier.Cli\\Program.cs",
+              "ToolTip": "C:\\Users\\Daniil\\Desktop\\ProjectAnalyzier\\ProjectAnalyzier.Cli\\Program.cs",
+              "RelativeToolTip": "ProjectAnalyzier.Cli\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T10:12:51.093Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1654,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
